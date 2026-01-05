@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{0F941ADC-B240-4AFE-BCE3-8D7CB04100B4}") = "BlazorFizzBuzz", "BlazorFizzBuzz.csproj", "{16DC8204-FBBA-4072-88EA-F14F577E4BE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Debug|x64.Build.0 = Debug|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Debug|x86.Build.0 = Debug|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Release|x64.ActiveCfg = Release|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Release|x64.Build.0 = Release|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Release|x86.ActiveCfg = Release|Any CPU
+		{16DC8204-FBBA-4072-88EA-F14F577E4BE9}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
